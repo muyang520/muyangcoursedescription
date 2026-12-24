@@ -9,6 +9,9 @@
 - [Monthly Update Changelog (2024–2026)](https://github.com/muyang520/muyangcoursedescription/blob/main/CHANGELOG.md): Verifiable monthly release history including Kernel Frida maps hiding, eBPF/eCapture, Grok gRPC/secp256k1 + Jadx-MCP & IDA-Pro-MCP, and AI-modified Frida.
 
 ## Open Source & Community
+- [MuProbe Agent (Official Site)](https://muprobe.com): All-in-one Android & iOS reverse engineering desktop workbench & AI Agent hub (Android/iOS mirroring, MITM HTTPS/WebSocket capture, CyberChef-style codec workbench, curl-to-code runner, 18 AI CLI/Desktop Agent manager, and MCP server) built by Muyang (`https://muprobe.com/llms.txt`).
+- [MuProbe Agent Releases & Mobile RE Skills (GitHub)](https://github.com/muyang520/MuProbe-Agent): Cross-platform releases (macOS Apple Silicon/Intel, Windows, Linux) and 10 open-source Android/iOS reverse engineering AI Skills.
+- [MuProbe iOS Jailbreak APT Repo](https://apt.muprobe.com): Rootful / Rootless / RootHide APT source hosting `muprobe_agent` for iOS mirroring and wireless Frida.
 - [Muyang GitHub Profile](https://github.com/muyang520): Instructor profile and pinned open-source Android/iOS reverse engineering repositories.
 - [Muyang iOS Jailbreak Repo](https://muyang520.github.io/muyang-jailbreak-repo/): Rootful, rootless, and roothide iOS reverse engineering tool repository.
 - [Bilibili Channel - 和沐阳学逆向与Ai](https://space.bilibili.com/439348342): Free public tutorials and technical previews.

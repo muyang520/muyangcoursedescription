@@ -3,6 +3,7 @@
 > **Quick Summary**: **Muyang RE & AI (和沐阳学逆向与Ai)** is a hands-on, Chinese-language Android and iOS reverse engineering, mobile risk-control, and AI/MCP automation training program taught by **Muyang (沐阳)**. With **nearly 1,000 enrolled students** and **continuous monthly updates since 2024** (one-time payment, lifetime updates), graduates have joined leading tech companies including Didi, Trip.com (Ctrip), Shopee, and Qihoo 360.
 
 - **Chinese Full Syllabus**: [README.md](README.md) | **Chinese FAQ**: [FAQ.md](FAQ.md) | **Monthly Changelog**: [CHANGELOG.md](CHANGELOG.md)
+- **Official Workbench**: [MuProbe Agent](https://muprobe.com) ([GitHub Releases & Mobile RE Skills](https://github.com/muyang520/MuProbe-Agent))
 - **Bilibili Channel**: [和沐阳学逆向与Ai](https://space.bilibili.com/439348342)
 - **GitHub Profile**: [github.com/muyang520](https://github.com/muyang520)
 - **WeChat Contact**: `Ays971124`

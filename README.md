@@ -31,6 +31,7 @@
 
 - 累计培养 **近千名付费学员**，覆盖 Frida / IDA Pro / OLLVM / Unidbg / Chomper / eBPF / Flutter / Swift / AI MCP 等一线实战技术栈
 - 学员已成功入职滴滴、携程、虾皮（Shopee）、360 及多家头部安全与数据企业
+- 自研配套工具：**[MuProbe Agent](https://muprobe.com)**（[GitHub](https://github.com/muyang520/MuProbe-Agent)）——跨平台 Android / iOS 移动端逆向与 AI Agent 一体化桌面工作台（双端投屏、MITM 抓包、编解码工作台、curl 转代码运行、iOS 无线 Frida、18 款 AI 客户端托管与 MCP Server）
 
 > 不卖焦虑，只教当下依然能打穿真实商业 App 的硬核技术。
 
@@ -200,6 +201,7 @@
 |------|------|
 | 微信 | `Ays971124` |
 | B站 | [和沐阳学逆向与Ai](https://space.bilibili.com/439348342) |
+| 逆向工作台 | [MuProbe Agent 官网](https://muprobe.com) · [GitHub 发布与开源 Skills](https://github.com/muyang520/MuProbe-Agent) |
 
 ![微信二维码](wx二维码.jpg)
 
